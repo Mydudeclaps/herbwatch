@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: Herbwatch
+## Notes: Saves timestamped Auctionator and TSM market quotes for offline guild sharing.
+## Version: 0.2
+## OptionalDeps: Auctionator, TradeSkillMaster
+## SavedVariables: HerbwatchScans
+Herbwatch.lua

@@ -1,0 +1,243 @@
+{
+  "enchanting": {
+    "Dust": [
+      [16204, "Illusion Dust"],
+      [11176, "Dream Dust"],
+      [11137, "Vision Dust"],
+      [11083, "Soul Dust"],
+      [10940, "Strange Dust"]
+    ],
+    "Essences": [
+      [16203, "Greater Eternal Essence"],
+      [16202, "Lesser Eternal Essence"],
+      [11175, "Greater Nether Essence"],
+      [11174, "Lesser Nether Essence"],
+      [11135, "Greater Mystic Essence"],
+      [11134, "Lesser Mystic Essence"],
+      [11082, "Greater Astral Essence"],
+      [10998, "Lesser Astral Essence"],
+      [10939, "Greater Magic Essence"],
+      [10938, "Lesser Magic Essence"],
+      [274030, "Malleable Essence of Nature"]
+    ],
+    "Shards & crystals": [
+      [14344, "Large Brilliant Shard"],
+      [14343, "Small Brilliant Shard"],
+      [20725, "Nexus Crystal"],
+      [11178, "Large Radiant Shard"],
+      [11177, "Small Radiant Shard"],
+      [11139, "Large Glowing Shard"],
+      [11138, "Small Glowing Shard"],
+      [11084, "Large Glimmering Shard"],
+      [10978, "Small Glimmering Shard"]
+    ],
+    "Rods": [
+      [6217, "Copper Rod"],
+      [6338, "Silver Rod"],
+      [11128, "Golden Rod"],
+      [11144, "Truesilver Rod"],
+      [16206, "Arcanite Rod"]
+    ],
+    "Other": [
+      [247786, "Mote of Magic"],
+      [247883, "Crude Wax Effigy"],
+      [247884, "Luminous Residue"],
+      [275724, "Hexed Pendant"],
+      [20746, "Lesser Wizard Oil"],
+      [20747, "Lesser Mana Oil"]
+    ]
+  },
+  "leather": {
+    "Leather": [
+      [8170, "Rugged Leather"],
+      [4304, "Thick Leather"],
+      [4234, "Heavy Leather"],
+      [2319, "Medium Leather"],
+      [2318, "Light Leather"],
+      [15417, "Devilsaur Leather"],
+      [248825, "Fel Leather"],
+      [249427, "Pristine Leather"],
+      [12810, "Enchanted Leather"],
+      [15422, "Frostsaber Leather"],
+      [15423, "Chimera Leather"],
+      [15419, "Warbear Leather"],
+      [2934, "Ruined Leather Scraps"]
+    ],
+    "Hides": [
+      [249428, "Pristine Hide"],
+      [8171, "Rugged Hide"],
+      [15407, "Cured Rugged Hide"],
+      [8169, "Thick Hide"],
+      [8172, "Cured Thick Hide"],
+      [4235, "Heavy Hide"],
+      [4236, "Cured Heavy Hide"],
+      [4232, "Medium Hide"],
+      [4233, "Cured Medium Hide"],
+      [783, "Light Hide"],
+      [4231, "Cured Light Hide"],
+      [4461, "Raptor Hide"],
+      [5082, "Thin Kodo Leather"],
+      [7428, "Shadowcat Hide"],
+      [8368, "Thick Wolfhide"],
+      [248824, "Fel Hide"]
+    ],
+    "Scales": [
+      [15416, "Black Dragonscale"],
+      [15412, "Green Dragonscale"],
+      [15414, "Red Dragonscale"],
+      [15415, "Blue Dragonscale"],
+      [15410, "Scale of Onyxia"],
+      [8165, "Worn Dragonscale"],
+      [12607, "Brilliant Chromatic Scale"],
+      [249429, "Pristine Scale"],
+      [15408, "Heavy Scorpid Scale"],
+      [8154, "Scorpid Scale"],
+      [8167, "Turtle Scale"],
+      [5784, "Slimy Murloc Scale"],
+      [5785, "Thick Murloc Scale"],
+      [6470, "Deviate Scale"],
+      [6471, "Perfect Deviate Scale"],
+      [7286, "Black Whelp Scale"],
+      [7287, "Red Whelp Scale"],
+      [7392, "Green Whelp Scale"]
+    ],
+    "Other": [
+      [15409, "Refined Deeprock Salt"],
+      [8150, "Deeprock Salt"],
+      [4289, "Salt"],
+      [5116, "Long Tail Feather"],
+      [8168, "Jet Black Feather"],
+      [15420, "Ironfeather"],
+      [20498, "Silithid Chitin"],
+      [20500, "Light Silithid Carapace"],
+      [20501, "Heavy Silithid Carapace"]
+    ]
+  },
+  "cloth": {
+    "Cloth": [
+      [14047, "Runecloth"],
+      [4338, "Mageweave Cloth"],
+      [4306, "Silk Cloth"],
+      [2592, "Wool Cloth"],
+      [2589, "Linen Cloth"],
+      [14256, "Felcloth"],
+      [14342, "Mooncloth"]
+    ],
+    "Bolts": [
+      [14048, "Bolt of Runecloth"],
+      [4339, "Bolt of Mageweave"],
+      [4305, "Bolt of Silk Cloth"],
+      [2997, "Bolt of Woolen Cloth"],
+      [2996, "Bolt of Linen Cloth"]
+    ],
+    "Silk": [
+      [14227, "Ironweb Spider Silk"],
+      [10285, "Shadow Silk"],
+      [4337, "Thick Spider's Silk"],
+      [3182, "Spider's Silk"]
+    ],
+    "Thread": [
+      [14341, "Rune Thread"],
+      [8343, "Heavy Silken Thread"],
+      [4291, "Silken Thread"],
+      [2321, "Fine Thread"],
+      [2320, "Coarse Thread"]
+    ]
+  },
+  "consumables": {
+    "Potions": [
+      [13444, "Major Mana Potion"],
+      [13446, "Major Healing Potion"],
+      [2459, "Swiftness Potion"],
+      [5634, "Free Action Potion"],
+      [13442, "Mighty Rage Potion"],
+      [3928, "Superior Healing Potion"],
+      [6149, "Greater Mana Potion"],
+      [3387, "Limited Invulnerability Potion"],
+      [241650, "Major Discolored Healing Potion"],
+      [250943, "Major Frenzy Potion"],
+      [250937, "Major Spellblasting Potion"],
+      [250955, "Potion of Beast Slaying"],
+      [13443, "Superior Mana Potion"],
+      [18253, "Major Rejuvenation Potion"]
+    ],
+    "Elixirs": [
+      [13452, "Elixir of the Mongoose"],
+      [250341, "Greater Mageblood Elixir"],
+      [13454, "Greater Arcane Elixir"],
+      [9187, "Elixir of Greater Agility"],
+      [9264, "Elixir of Shadow Power"],
+      [6373, "Elixir of Fire Power"],
+      [13445, "Elixir of Greater Defense"],
+      [9155, "Arcane Elixir"],
+      [250333, "Greater Cleric's Elixir"],
+      [250335, "Elixir of Greater Fortitude"]
+    ],
+    "Flasks": [
+      [13512, "Flask of Supreme Power"],
+      [13511, "Flask of Distilled Wisdom"],
+      [13510, "Flask of the Titans"],
+      [13513, "Flask of Chromatic Resistance"],
+      [274273, "Flask of Natural Accuracy"],
+      [274274, "Flask of Natural Aggression"],
+      [274275, "Flask of Natural Precision"],
+      [274276, "Flask of Natural Swiftness"]
+    ],
+    "Protection": [
+      [13457, "Greater Fire Protection Potion"],
+      [13459, "Greater Shadow Protection Potion"],
+      [13458, "Greater Nature Protection Potion"],
+      [13456, "Greater Frost Protection Potion"],
+      [13461, "Greater Arcane Protection Potion"]
+    ],
+    "Food & drink": [
+      [7676, "Thistle Tea"],
+      [249870, "Sage's Tea"],
+      [13931, "Nightfin Soup"],
+      [13928, "Grilled Squid"],
+      [12217, "Dragonbreath Chili"],
+      [21151, "Rumsey Rum Black Label"],
+      [6657, "Savory Deviate Delight"],
+      [12820, "Winterfall Firewater"],
+      [6887, "Spotted Yellowtail"],
+      [13932, "Poached Sunscale Salmon"],
+      [13935, "Baked Salmon"],
+      [250072, "Swiftstrike Steak"],
+      [274971, "Briny Seafood Stew"]
+    ],
+    "Weapon buffs": [
+      [12404, "Dense Sharpening Stone"],
+      [12643, "Dense Weightstone"],
+      [18262, "Elemental Sharpening Stone"],
+      [7964, "Solid Sharpening Stone"]
+    ]
+  },
+  "ammo": {
+    "Bullets": [
+      [15997, "Thorium Shells"],
+      [10513, "Mithril Gyro-Shot"],
+      [10512, "Hi-Impact Mithril Slugs"],
+      [8069, "Crafted Solid Shot"],
+      [11630, "Rockshard Pellets"],
+      [274388, "Swiftstrike Shot"],
+      [11284, "Accurate Slugs"],
+      [8068, "Crafted Heavy Shot"],
+      [3465, "Exploding Shot"],
+      [3033, "Solid Shot"],
+      [2519, "Heavy Shot"],
+      [8067, "Crafted Light Shot"],
+      [2516, "Light Shot"],
+      [5568, "Smooth Pebble"]
+    ],
+    "Arrows": [
+      [18042, "Thorium Headed Arrow"],
+      [274387, "Swiftfeather Arrow"],
+      [11285, "Jagged Arrow"],
+      [9399, "Precision Arrow"],
+      [3030, "Razor Arrow"],
+      [3464, "Feathered Arrow"],
+      [2515, "Sharp Arrow"],
+      [2512, "Rough Arrow"]
+    ]
+  }
+}
